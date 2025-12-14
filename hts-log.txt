@@ -1,0 +1,24 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 14 Dec 2025 14:08:07 at https://www.sacred-texts.com/hin/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar -*.mp3 +*.ttf -*.pdf
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.sacred-texts.com/hin/ -O1 "C:\DK-SITES\ved" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar -*.mp3 +*.ttf -*.pdf )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+14:08:07	Warning: 	Cache: damaged cache, trying to repair
+14:08:07	Warning: 	Cache: 0 bytes successfully recovered in 0 entries
+14:08:07	Warning: 	Cache: error trying to open the cache
+15:01:15	Warning: 	Retry after error -5 (Unable to get server's address: No such host is known. ) at link https://s7.addthis.com/static/btn/v2/lg-share-en.gif (from https://www.sacred-texts.com/hin/)
+15:01:15	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://s7.addthis.com/js/250/addthis_widget.js (from https://www.sacred-texts.com/hin/)
+15:01:15	Error: 	"Not Found" (404) at link https://sacred-texts.com/img/logo.jpg (from https://www.sacred-texts.com/hin/maha/index.htm)
+15:41:42	Warning: 	Retry after error -5 (Unable to get server's address: No such host is known. ) at link https://rcm-images.amazon.com/images/G/01/rcm/120x240.gif (from https://www.sacred-texts.com/hin/rigveda/index.htm)
+16:40:00	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://s7.addthis.com/static/btn/v2/lg-share-en.gif (from https://www.sacred-texts.com/hin/)
+16:40:00	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://s7.addthis.com/js/250/addthis_widget.js (from https://www.sacred-texts.com/hin/)
+16:52:16	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://rcm-images.amazon.com/images/G/01/rcm/120x240.gif (from https://www.sacred-texts.com/hin/rigveda/index.htm)
+17:05:23	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://s7.addthis.com/static/btn/v2/lg-share-en.gif (from https://www.sacred-texts.com/hin/)
+17:05:23	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://s7.addthis.com/js/250/addthis_widget.js (from https://www.sacred-texts.com/hin/)
+17:05:24	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://rcm-images.amazon.com/images/G/01/rcm/120x240.gif (from https://www.sacred-texts.com/hin/rigveda/index.htm)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 hours 0 minutes 43 seconds : 14326 links scanned, 14315 files written (252173143 bytes overall) [117461235 bytes received at 10832 bytes/sec], 220290586 bytes transferred using HTTP compression in 13507 files, ratio 32%, 185.9 requests per connection
+(4 errors, 9 warnings, 0 messages)
